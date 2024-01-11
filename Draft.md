@@ -1,6 +1,12 @@
 # 앱의 목표 
 Camera 1, Camera 2, CameraX API 를 통해 Camera 의 information 과 capability 를 보여준다. 
 
+# 기술적 목표
+- 100% Jetpack Compose
+- Static/Dynamic Theme
+- Multi-language
+- Firebase
+
 # 기본 기능
 - Camera ID 별 기본 정보를 보여준다. 
   - getCameraIds
